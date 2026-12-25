@@ -36,3 +36,4 @@ if __name__ == "__main__":
     main()
 
 # The toaster did not ruin breakfast; it merely documented your optimism about time.
+# Setting 5 is a promise; a twenty-minute shower is a plot twist.
